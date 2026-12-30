@@ -1,0 +1,20 @@
+paper_claim	paper_section	lean_declaration	scope_class	scope_notes	comparator
+Theorem 3.1 (Algebraic orbit positions and ellipticity)	Section 3		not formalized	Outside the scope of this package.	no
+Corollary 9.1 (Direction tests)	Section 9		not formalized	Outside the scope of this package.	no
+Theorem 10.1 (Generic independence on periodic graphs)	Section 10		not formalized	Outside the scope of this package.	no
+Theorem 10.2 (Derivatives of a first integral and of leaves)	Section 10		not formalized	Outside the scope of this package.	no
+Corollary 10.3 (Billiard applications)	Section 10		not formalized	Outside the scope of this package.	no
+Corollary 12.2 (Invariant loci in jet spaces)	Section 12		not formalized	Outside the scope of this package.	no
+Corollary 14.2 (Phase factors in the evaluation determinant)	Section 14		not formalized	Outside the scope of this package.	no
+Theorem 15.1 (Independence of weighted profiles)	Section 15		not formalized	Outside the scope of this package.	no
+Theorem 17.1 (Finite derivative test)	Section 17		not formalized	Outside the scope of this package.	no
+Theorem 19.1 (Wall and line field comparison)	Section 19		not formalized	Outside the scope of this package.	no
+Corollary 19.2 (Initial edge direction test)	Section 19		not formalized	Outside the scope of this package.	no
+Theorem 21.1 (Chord length from the mixed rectangle)	Section 21	Billiards.Jet.theorem_21_1	PROVED	Take two disjoint open arcs of a noncircular strictly convex regular real analytic closed plane oval, with regular analytic parameters on nonempty open intervals. Each rectangle of mixed derivatives (5 by 22 or 22 by 5) gives a rational germ formula for chord length and determines it on a common open dense set against complex planar jets with nonzero base length satisfying the complex bilinear squared distance equations through the indicated orders, without conjugation.	yes
+Corollary 22.1 (Rigidity from the mixed distance derivative)	Section 22	Billiards.Arc.corollary_22_1	PROVED	Take two disjoint open arcs on each closed strictly convex regular real analytic plane oval. Corresponding arcs share nonempty open parameter intervals. Each parametrization is real analytic with nonzero velocity throughout. If the signed mixed derivatives of distance agree on a nonempty open subrectangle, one Euclidean isometry matches both pairs on their full intervals and carries the first oval onto the second.	yes
+Theorem 23.1 (Jets of a stationary chain)	Section 23		not formalized	Outside the scope of this package.	no
+Theorem 24.1 (Periodic slice continuation)	Section 24		not formalized	Outside the scope of this package.	no
+Theorem 25.1 (Algebraicity from the logarithmic curvature derivative)	Section 25		not formalized	Outside the scope of this package.	no
+Theorem 25.2 (Curvature radius and position primitives)	Section 25		not formalized	Outside the scope of this package.	no
+Theorem 25.3 (Support functions over Abelian integrals)	Section 25		not formalized	Outside the scope of this package.	no
+Theorem 25.4 (Exponential velocity bounds)	Section 25		not formalized	Outside the scope of this package.	no

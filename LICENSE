@@ -1,0 +1,10 @@
+Copyright (C) Dave Goel 2026--now. All rights reserved.
+
+All rights in the new Lean source, scripts and documentation are reserved by Dave Goel.
+
+The file lean/Billiards/IntervalIntegral.lean is adapted from the Tau Ceti project.
+Copyright (c) 2026 The Tau Ceti contributors. The original license governs
+this file. Its full text is in lean/third_party/TauCeti-LICENSE.
+See NOTICE and lean/third_party/TauCeti.md for attribution and changes.
+
+This notice does not change any terms for the manuscript or third-party dependencies.

@@ -1,0 +1,11 @@
+Billiards, version 1
+Copyright (C) Dave Goel 2026--now. All rights reserved for the new material.
+
+The only vendored Lean source is lean/Billiards/IntervalIntegral.lean.
+Copyright (c) 2026 The Tau Ceti contributors. All rights reserved.
+Authors: The Tau Ceti contributors
+License: Apache License, Version 2.0, reproduced in lean/third_party/TauCeti-LICENSE.
+Source: https://github.com/TauCetiProject/TauCeti/blob/040e460d13a512f97280ca701265d75f71114490/TauCeti/Analysis/Analytic/IntervalIntegral.lean
+Changes: exposed the public section for modular compilation, updated the name of a norm lemma, and relocated the file into Billiards.
+
+The primitive argument in lean/Billiards/AnchorPrimitive.lean draws on the construction in AnalyticClasses.lean in the Lean formalization of Anantharaman, Vizuete, Hendrickx and Mauroy, arXiv:2603.03943. The proof here applies to an arbitrary primitive, using the fundamental theorem of calculus and the Tau Ceti averaging theorem.
